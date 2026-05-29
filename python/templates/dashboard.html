@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='styles/style.css') }}"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="{{url_for('static', filename='scripts/tabScript.js')}}"></script>
+    <script src="{{ url_for('static', filename='scripts/weekChart.js') }}"></script>
+    <script src="{{ url_for('static', filename='scripts/monthChart.js') }}"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="menuColumn" class="secondaryBackground">
+      <img src="../static/icons/logo.png" alt="logo" id="logo" />
+      <img
+        src="../static/icons/homeIcon.png"
+        alt="homeIcon"
+        id="homeIcon"
+        class="menus"
+      />
+      <img
+        src="../static/icons/logOutIcon.png"
+        alt="logOutIcon"
+        id="logOutIcon"
+      />
+    </div>
+    <div id="mainDashboard" class="mainBackground">
+      <div id="dataMenu">
+        <section class="dataTab" data-type="temperature">
+          <div class="maxValue">
+            <span>MAX: </span>
+            <span class="statValue">No values yet</span>
+          </div>
+          <div class="minValue">
+            <span>MIN: </span>
+            <span class="statValue">No values yet</span>
+          </div>
+          <span class="statName">Temperature</span>
+        </section>
+        <section class="dataTab" data-type="light">
+          <div class="maxValue">
+            <span>MAX: </span>
+            <span class="statValue">No values yet</span>
+          </div>
+          <div class="minValue">
+            <span>MIN: </span>
+            <span class="statValue">No values yet</span>
+          </div>
+          <span class="statName">Light</span>
+        </section>
+        <section class="dataTab" data-type="humidity">
+          <div class="maxValue">
+            <span>MAX: </span>
+            <span class="statValue">No values yet</span>
+          </div>
+          <div class="minValue">
+            <span>MIN: </span>
+            <span class="statValue">No values yet</span>
+          </div>
+          <span class="statName">Humidity</span>
+        </section>
+      </div>
+      <canvas id="weekChart" width="400" height="200"></canvas>
+    </div>
+    <div id="rightColumn" class="secondaryBackground">
+      <div id="lastMonthContainer">
+        <span>LAST MONTH</span>
+        <canvas id="lastMonthChart" width="400" height="200"></canvas>
+      </div>
+      <div id="weatherContainer">
+        <span>CURRENT WEATHER</span>
+        <img
+          src="../static/icons/icons8-moderate-rain-150x150-enhanced.png"
+          alt="rainIcon"
+          id="rainIcon"
+        />
+        <div id="weatherColContainer">
+          <section class="weatherCol">
+            <span class="hour">10</span>
+            <span class="hour">11</span>
+            <span class="hour">12</span>
+          </section>
+          <section class="weatherCol">
+            <span class="weatherInfo">Rain</span>
+            <span class="weatherInfo">Rain</span>
+            <span class="weatherInfo">Rain</span>
+          </section>
+          <section class="weatherCol">
+            <span class="weatherInfo">12°C</span>
+            <span class="weatherInfo">12°C</span>
+            <span class="weatherInfo">13°C</span>
+          </section>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

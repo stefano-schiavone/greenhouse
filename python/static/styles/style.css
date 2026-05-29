@@ -1,0 +1,218 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  font-family: "Poppins", sans-serif;
+}
+
+.mainBackground {
+  background: linear-gradient(
+    179.91deg,
+    #1f1f1f 6.42%,
+    #1c1c1c 15.51%,
+    #1a1a1a 22.36%,
+    #171717 36.55%,
+    #141414 47.9%,
+    #121212 58.99%,
+    #0f0f0f 81.95%,
+    #0a0a0a 99.92%
+  );
+}
+
+.secondaryBackground {
+  background: linear-gradient(
+    179.91deg,
+    #1f1f1f 0.08%,
+    #1c1c1c 6.07%,
+    #1a1a1a 14.06%,
+    #171717 26.04%,
+    #141414 40.02%,
+    #121212 58.99%,
+    #0f0f0f 81.95%,
+    #0a0a0a 99.92%
+  );
+}
+
+#menuColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 100vh;
+  width: 5vw;
+}
+
+#mainDashboard {
+  height: 100vh;
+  width: 70vw;
+}
+
+#rightColumn {
+  height: 100vh;
+  width: 25vw;
+}
+
+#logo {
+  width: 90%;
+  height: auto;
+  margin-top: 6vh;
+  filter: saturate(2);
+}
+
+#homeIcon {
+  position: relative;
+  top: -8%;
+  width: 60%;
+  height: auto;
+  filter: saturate(2);
+}
+
+#logOutIcon {
+  width: 60%;
+  height: auto;
+  margin-bottom: 6vh;
+  filter: saturate(2);
+}
+
+.menus {
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.8));
+}
+
+.menus.selectedIcon {
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.8));
+  transition: filter 0.3s ease;
+}
+
+#dataMenu {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 100%;
+  height: 25vh;
+}
+
+.dataTab {
+  display: flex;
+  flex-direction: column;
+  width: 28%;
+  height: 60%;
+  background-image: linear-gradient(
+    0deg,
+    hsl(0deg 0% 28%) 0%,
+    hsl(344deg 0% 26%) 11%,
+    hsl(344deg 0% 23%) 36%,
+    hsl(344deg 0% 21%) 62%,
+    hsl(344deg 0% 19%) 82%,
+    hsl(344deg 0% 17%) 93%,
+    hsl(344deg 0% 14%) 99%,
+    hsl(0deg 0% 12%) 100%
+  );
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  padding-top: 2%;
+  transition: margin 0.4s ease-in-out, width 0.4s ease-in-out,
+    height 0.4s ease-in-out;
+}
+
+.dataTab.selected {
+  margin-left: -2%;
+  margin-right: -2%;
+  width: 32%;
+  height: 90%;
+}
+
+.maxValue {
+  color: #d6d6d6;
+  margin-left: 15%;
+}
+
+.minValue {
+  color: #d6d6d6;
+  margin-left: 15%;
+}
+
+.statValue {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  transition: font-size 0.4s ease-in-out;
+}
+
+.statName {
+  font-size: 16px;
+  color: #d6d6d6;
+  margin-left: 15%;
+  transition: font-size 0.4s ease-in-out;
+}
+
+.dataTab.selected .statValue {
+  font-size: 28px;
+}
+.dataTab.selected .statName {
+  font-size: 30px;
+}
+
+#lastMonthContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 50vh;
+}
+
+#lastMonthContainer span,
+#weatherContainer span {
+  font-size: 20px;
+  color: #d6d6d6;
+  font-weight: 600;
+  margin-top: 15%;
+  margin-left: 5%;
+}
+
+#weatherContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 50vh;
+}
+
+#rainIcon {
+  width: 40%;
+  height: auto;
+  filter: saturate(2);
+}
+
+#weatherColContainer {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: fit-content;
+  justify-content: center;
+}
+
+#weatherColContainer span {
+  margin: 0;
+}
+
+.weatherCol {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30%;
+  text-align: center;
+}
+
+.weatherCol .hour {
+  margin-left: 0;
+}
+
+.hour {
+  color: #d6d6d6;
+}
+
+.weatherInfo {
+  color: #ffffff;
+}
